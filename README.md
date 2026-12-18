@@ -2,6 +2,6 @@
 
 This is a demo project created to gain skills in working with Git.
 
----
+Kirill Egorov
 
-Kirill Egorov# Description of the demonstration project
+Hello, everyone!
